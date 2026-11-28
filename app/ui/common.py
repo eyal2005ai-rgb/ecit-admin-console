@@ -113,6 +113,28 @@ class AboutDialog(QDialog):
         buttons = QDialogButtonBox(QDialogButtonBox.Close)
         lic = buttons.addButton("View license", QDialogButtonBox.ActionRole)
         lic.clicked.connect(lambda: EulaDialog(self, require_accept=False).exec())
+        notices = buttons.addButton("Third-party notices", QDialogButtonBox.ActionRole)
+        notices.clicked.connect(lambda: NoticesDialog(self).exec())
+        buttons.rejected.connect(self.reject)
+        lay.addWidget(buttons)
+
+
+class NoticesDialog(QDialog):
+    """Open-source components and their licenses (required by the LGPL and others)."""
+
+    def __init__(self, parent=None):
+        super().__init__(parent)
+        self.setWindowTitle(f"{APP_NAME} — Third-party notices")
+        self.resize(720, 600)
+        lay = QVBoxLayout(self)
+        try:
+            body = resource_path("THIRD_PARTY_NOTICES.txt").read_text(encoding="utf-8")
+        except OSError:
+            body = "THIRD_PARTY_NOTICES.txt is missing from this installation."
+        text = QPlainTextEdit(body)
+        text.setReadOnly(True)
+        lay.addWidget(text)
+        buttons = QDialogButtonBox(QDialogButtonBox.Close)
         buttons.rejected.connect(self.reject)
         lay.addWidget(buttons)
 

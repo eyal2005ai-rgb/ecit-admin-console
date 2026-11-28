@@ -10,9 +10,9 @@ through five portals. Version 0.1 starts with the job that matters most for secu
 
 | Platform | Download | Requirements |
 |---|---|---|
-| Windows | [ECIT-Admin-Console-0.1.0-setup.exe](https://github.com/eyal2005ai-rgb/ecit-admin-console/releases/download/v0.1.0/ECIT-Admin-Console-0.1.0-setup.exe) | Windows 10/11 64-bit, no admin rights needed |
-| Mac (Apple silicon, M1 and later) | [ECIT-Admin-Console-0.1.0-mac-apple-silicon.dmg](https://github.com/eyal2005ai-rgb/ecit-admin-console/releases/download/v0.1.0/ECIT-Admin-Console-0.1.0-mac-apple-silicon.dmg) | macOS 11 or later |
-| Mac (Intel) | [ECIT-Admin-Console-0.1.0-mac-intel.dmg](https://github.com/eyal2005ai-rgb/ecit-admin-console/releases/download/v0.1.0/ECIT-Admin-Console-0.1.0-mac-intel.dmg) | macOS 11 or later |
+| Windows | [ECIT-Admin-Console-0.1.1-setup.exe](https://github.com/eyal2005ai-rgb/ecit-admin-console/releases/download/v0.1.1/ECIT-Admin-Console-0.1.1-setup.exe) | Windows 10/11 64-bit, no admin rights needed |
+| Mac (Apple silicon, M1 and later) | [ECIT-Admin-Console-0.1.1-mac-apple-silicon.dmg](https://github.com/eyal2005ai-rgb/ecit-admin-console/releases/download/v0.1.1/ECIT-Admin-Console-0.1.1-mac-apple-silicon.dmg) | macOS 11 or later |
+| Mac (Intel) | [ECIT-Admin-Console-0.1.1-mac-intel.dmg](https://github.com/eyal2005ai-rgb/ecit-admin-console/releases/download/v0.1.1/ECIT-Admin-Console-0.1.1-mac-intel.dmg) | macOS 11 or later |
 
 All versions: see [Releases](https://github.com/eyal2005ai-rgb/ecit-admin-console/releases). Product page: [ecit.co.il](https://ecit.co.il). SHA-256 checksums are attached to each release (`SHA256SUMS.txt`).
 

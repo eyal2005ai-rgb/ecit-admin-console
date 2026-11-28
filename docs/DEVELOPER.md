@@ -1,4 +1,4 @@
-# ECIT Admin Console — v0.1.0
+# ECIT Admin Console — v0.1.1
 
 Everyday Microsoft 365 admin jobs in **one window** instead of clicking through several portals.
 Free tool by ECIT · info@ecit.co.il · ecit.co.il
@@ -54,9 +54,9 @@ python main.py
 
 ## Build installers (unsigned)
 
-- Mac: `./packaging/build_mac.sh` → `dist/ECIT-Admin-Console-0.1.0-mac.dmg` (set `DMG_NAME` to rename)
+- Mac: `./packaging/build_mac.sh` → `dist/ECIT-Admin-Console-0.1.1-mac.dmg` (set `DMG_NAME` to rename)
 - Or push a tag `v*`: GitHub Actions (`.github/workflows/release.yml`) builds Windows + both Mac versions and creates a pre-release with SHA256SUMS.txt
-- Windows: `packaging\build_windows.bat` (needs Inno Setup 6) → `dist\ECIT-Admin-Console-0.1.0-setup.exe`
+- Windows: `packaging\build_windows.bat` (needs Inno Setup 6) → `dist\ECIT-Admin-Console-0.1.1-setup.exe`
 
 PyInstaller can't cross-compile: build the Mac version on a Mac and the Windows version on Windows.
 

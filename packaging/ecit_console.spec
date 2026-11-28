@@ -15,4 +15,4 @@ coll = COLLECT(exe, a.binaries, a.datas, name="ECIT Admin Console")
 if sys.platform == "darwin":
     app = BUNDLE(coll, name="ECIT Admin Console.app", icon=icon,
                  bundle_identifier="il.co.ecit.adminconsole",
-                 info_plist={"CFBundleShortVersionString": "0.1.0", "NSHighResolutionCapable": True})
+                 info_plist={"CFBundleShortVersionString": "0.1.1", "NSHighResolutionCapable": True})

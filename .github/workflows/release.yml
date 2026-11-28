@@ -1,6 +1,6 @@
 # Builds the unsigned installers and publishes them as a GitHub release.
-# Push a tag like v0.1.0 to run it (or start it by hand from the Actions tab).
-# Releases are created as PRE-RELEASES; mark them as "latest" by hand once tested.
+# Push a tag like v0.1.1 to run it (or start it by hand from the Actions tab).
+# Set prerelease below to true for test builds.
 name: Build and release
 
 on:
@@ -41,9 +41,9 @@ jobs:
       matrix:
         include:
           - runner: macos-latest        # Apple silicon (arm64)
-            dmg: ECIT-Admin-Console-0.1.0-mac-apple-silicon.dmg
+            dmg: ECIT-Admin-Console-0.1.1-mac-apple-silicon.dmg
           - runner: macos-15-intel      # Intel (x86_64)
-            dmg: ECIT-Admin-Console-0.1.0-mac-intel.dmg
+            dmg: ECIT-Admin-Console-0.1.1-mac-intel.dmg
     runs-on: ${{ matrix.runner }}
     steps:
       - uses: actions/checkout@v4
@@ -75,16 +75,19 @@ jobs:
       - name: Publish release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: ${{ github.ref_type == 'tag' && github.ref_name || 'v0.1.0' }}
-          name: ECIT Admin Console ${{ github.ref_type == 'tag' && github.ref_name || 'v0.1.0' }}
-          prerelease: true
+          tag_name: ${{ github.ref_type == 'tag' && github.ref_name || 'v0.1.1' }}
+          name: ECIT Admin Console ${{ github.ref_type == 'tag' && github.ref_name || 'v0.1.1' }}
+          prerelease: false
+          make_latest: true
           files: out/*
           body: |
-            **Pre-release for testing.** Unsigned installers.
+            ECIT Admin Console: everyday Microsoft 365 admin jobs in one window, starting with **Offboard employee**.
 
-            - Windows 10/11 (64-bit): `ECIT-Admin-Console-0.1.0-setup.exe`
-            - Mac with Apple silicon (M1 and later): `ECIT-Admin-Console-0.1.0-mac-apple-silicon.dmg`
-            - Mac with Intel processor: `ECIT-Admin-Console-0.1.0-mac-intel.dmg`
+            **What's new in 0.1.1:** final End User License Agreement (version 1.0, shown again on first launch) and a new *Third-party notices* button in About.
+
+            - Windows 10/11 (64-bit): `ECIT-Admin-Console-0.1.1-setup.exe`
+            - Mac with Apple silicon (M1 and later): `ECIT-Admin-Console-0.1.1-mac-apple-silicon.dmg`
+            - Mac with Intel processor: `ECIT-Admin-Console-0.1.1-mac-intel.dmg`
 
             First run: register the app in your own tenant (Connections… in the app, or `create-app-registration.ps1`). See the README.
             Verify downloads with `SHA256SUMS.txt`.
