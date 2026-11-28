@@ -22,6 +22,12 @@ WizardStyle=modern
 [Files]
 Source: "..\dist\Admin Console for M365\*"; DestDir: "{app}"; Flags: recursesubdirs ignoreversion
 
+[InstallDelete]
+; Clean up shortcuts and the program file from versions released as "ECIT Admin Console" (0.1.1 and earlier).
+Type: files; Name: "{app}\ECIT Admin Console.exe"
+Type: files; Name: "{group}\ECIT Admin Console.lnk"
+Type: files; Name: "{autodesktop}\ECIT Admin Console.lnk"
+
 [Icons]
 Name: "{group}\Admin Console for M365"; Filename: "{app}\Admin Console for M365.exe"
 Name: "{autodesktop}\Admin Console for M365"; Filename: "{app}\Admin Console for M365.exe"; Tasks: desktopicon
