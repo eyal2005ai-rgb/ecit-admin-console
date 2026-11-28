@@ -9,10 +9,10 @@ a = Analysis([str(root / "main.py")], pathex=[str(root)],
              datas=[(str(root / "resources"), "resources"), (str(root / "docs"), "docs")],
              excludes=["tkinter", "PySide6.QtWebEngineCore", "PySide6.Qt3DCore"])
 pyz = PYZ(a.pure)
-exe = EXE(pyz, a.scripts, [], exclude_binaries=True, name="ECIT Admin Console",
+exe = EXE(pyz, a.scripts, [], exclude_binaries=True, name="Admin Console for M365",
           console=False, icon=icon)
-coll = COLLECT(exe, a.binaries, a.datas, name="ECIT Admin Console")
+coll = COLLECT(exe, a.binaries, a.datas, name="Admin Console for M365")
 if sys.platform == "darwin":
-    app = BUNDLE(coll, name="ECIT Admin Console.app", icon=icon,
+    app = BUNDLE(coll, name="Admin Console for M365.app", icon=icon,
                  bundle_identifier="il.co.ecit.adminconsole",
-                 info_plist={"CFBundleShortVersionString": "0.1.1", "NSHighResolutionCapable": True})
+                 info_plist={"CFBundleShortVersionString": "0.1.2", "NSHighResolutionCapable": True})

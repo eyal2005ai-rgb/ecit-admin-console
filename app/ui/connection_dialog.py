@@ -20,7 +20,7 @@ HOW_TO = f"""
 ECIT has no access to it, and you can delete it at any time.</p>
 <ol>
 <li>Open <b>entra.microsoft.com</b> → <b>Identity → Applications → App registrations → New registration</b>.</li>
-<li>Name: <code>ECIT Admin Console</code>. Supported account types:
+<li>Name: <code>Admin Console for M365</code>. Supported account types:
     <b>Accounts in this organizational directory only (Single tenant)</b>.</li>
 <li>Redirect URI: platform <b>Public client/native (mobile &amp; desktop)</b>, value
     <code>{cx.REDIRECT_URI}</code>. Click <b>Register</b>.</li>

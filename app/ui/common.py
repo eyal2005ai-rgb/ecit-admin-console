@@ -105,7 +105,9 @@ class AboutDialog(QDialog):
             f"<h3>{APP_NAME}</h3><p>Version {APP_VERSION}</p>"
             f"<p>By {PUBLISHER}<br/><a href='mailto:{CONTACT_EMAIL}'>{CONTACT_EMAIL}</a> · "
             f"<a href='{WEBSITE}'>ecit.co.il</a></p>"
-            "<p>Need help managing Microsoft 365? ECIT offers professional managed services.</p>")
+            "<p>Need help managing Microsoft 365? ECIT offers professional managed services.</p>"
+            "<p><small>Previously released as ECIT Admin Console. Not affiliated with or endorsed by "
+            "Microsoft. Microsoft 365 is a trademark of the Microsoft group of companies.</small></p>")
         info.setOpenExternalLinks(True)
         info.setAlignment(Qt.AlignCenter)
         info.setWordWrap(True)

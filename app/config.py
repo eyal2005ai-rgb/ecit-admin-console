@@ -1,13 +1,13 @@
-"""Central configuration for the ECIT One-Window Admin Console."""
+"""Central configuration for the Admin Console for M365."""
 from __future__ import annotations
 
 import os
 import sys
 from pathlib import Path
 
-APP_NAME = "ECIT Admin Console"
+APP_NAME = "Admin Console for M365"
 APP_ID = "ECITAdminConsole"
-APP_VERSION = "0.1.1"
+APP_VERSION = "0.1.2"
 PUBLISHER = "ECIT IT Services"
 CONTACT_EMAIL = "info@ecit.co.il"
 WEBSITE = "https://ecit.co.il"
@@ -31,7 +31,7 @@ SCOPES = [
     "UserAuthenticationMethod.ReadWrite.All", # remove MFA methods
 ]
 
-EULA_VERSION = "1.0"
+EULA_VERSION = "1.1"
 
 
 def resource_path(relative: str) -> Path:

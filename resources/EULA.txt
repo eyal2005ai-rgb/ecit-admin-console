@@ -1,9 +1,9 @@
-ECIT ADMIN CONSOLE - END USER LICENSE AGREEMENT
-Version 1.0 - effective 28 November 2026
+ADMIN CONSOLE FOR M365 - END USER LICENSE AGREEMENT
+Version 1.1 - effective 28 November 2026
 
 IMPORTANT - READ CAREFULLY. This End User License Agreement (the "Agreement") is a binding agreement between you and ECIT IT Services, a sole proprietorship (osek murshe) registered in Israel, contact: info@ecit.co.il ("ECIT", "we", "us"). "You" means the individual who installs or uses the Software and, where that individual acts for an organization (an employer, a client or a managed-service customer), also that organization. If you accept on behalf of an organization, you confirm that you are authorized to bind it.
 
-BY CLICKING "I ACCEPT", OR BY INSTALLING, COPYING, OPENING OR USING THE ECIT ADMIN CONSOLE, INCLUDING ITS INSTALLERS, PROGRAM FILES, SCRIPTS, DOCUMENTATION, REPORT TEMPLATES AND ANY UPDATES (the "Software"), YOU AGREE TO THIS AGREEMENT. IF YOU DO NOT AGREE, DO NOT INSTALL OR USE THE SOFTWARE.
+BY CLICKING "I ACCEPT", OR BY INSTALLING, COPYING, OPENING OR USING THE ADMIN CONSOLE FOR M365 (PREVIOUSLY RELEASED AS "ECIT ADMIN CONSOLE"), INCLUDING ITS INSTALLERS, PROGRAM FILES, SCRIPTS, DOCUMENTATION, REPORT TEMPLATES AND ANY UPDATES (the "Software"), YOU AGREE TO THIS AGREEMENT. IF YOU DO NOT AGREE, DO NOT INSTALL OR USE THE SOFTWARE.
 
 THE SOFTWARE MAKES REAL CHANGES TO YOUR MICROSOFT 365 TENANT, SOME OF WHICH CANNOT BE UNDONE. PLEASE READ SECTIONS 3, 4, 8 AND 9 IN PARTICULAR.
 
@@ -79,7 +79,7 @@ You will defend, indemnify and hold harmless ECIT, its owner, employees and cont
 
 11. THIRD-PARTY SERVICES AND TRADEMARKS
 11.1 The Software works with services operated by third parties, mainly Microsoft. Your use of those services is governed by their own terms, and ECIT is not responsible for them, for their availability, or for their acts or omissions.
-11.2 Microsoft, Microsoft 365, Microsoft Entra, Windows, Outlook and Teams are trademarks of the Microsoft group of companies. macOS is a trademark of Apple Inc. The Software is not made, endorsed, certified or supported by Microsoft or Apple. Third-party names are used only to describe compatibility.
+11.2 Microsoft, Microsoft 365, Microsoft Entra, Windows, Outlook and Teams are trademarks of the Microsoft group of companies. macOS is a trademark of Apple Inc. The Software is not made, endorsed, certified or supported by Microsoft or Apple. Third-party names, including "M365" in the name of the Software, are used only to describe compatibility, and the Software is not affiliated with Microsoft.
 
 
 12. OFFICIAL DOWNLOADS AND SECURITY

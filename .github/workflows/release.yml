@@ -1,5 +1,5 @@
 # Builds the unsigned installers and publishes them as a GitHub release.
-# Push a tag like v0.1.1 to run it (or start it by hand from the Actions tab).
+# Push a tag like v0.1.2 to run it (or start it by hand from the Actions tab).
 # Set prerelease below to true for test builds.
 name: Build and release
 
@@ -34,16 +34,16 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: windows
-          path: dist/ECIT-Admin-Console-*-setup.exe
+          path: dist/Admin-Console-for-M365-*-setup.exe
 
   mac:
     strategy:
       matrix:
         include:
           - runner: macos-latest        # Apple silicon (arm64)
-            dmg: ECIT-Admin-Console-0.1.1-mac-apple-silicon.dmg
+            dmg: Admin-Console-for-M365-0.1.2-mac-apple-silicon.dmg
           - runner: macos-15-intel      # Intel (x86_64)
-            dmg: ECIT-Admin-Console-0.1.1-mac-intel.dmg
+            dmg: Admin-Console-for-M365-0.1.2-mac-intel.dmg
     runs-on: ${{ matrix.runner }}
     steps:
       - uses: actions/checkout@v4
@@ -75,19 +75,19 @@ jobs:
       - name: Publish release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: ${{ github.ref_type == 'tag' && github.ref_name || 'v0.1.1' }}
-          name: ECIT Admin Console ${{ github.ref_type == 'tag' && github.ref_name || 'v0.1.1' }}
+          tag_name: ${{ github.ref_type == 'tag' && github.ref_name || 'v0.1.2' }}
+          name: Admin Console for M365 ${{ github.ref_type == 'tag' && github.ref_name || 'v0.1.2' }}
           prerelease: false
           make_latest: true
           files: out/*
           body: |
-            ECIT Admin Console: everyday Microsoft 365 admin jobs in one window, starting with **Offboard employee**.
+            Admin Console for M365 (by ECIT; previously released as ECIT Admin Console): everyday Microsoft 365 admin jobs in one window, starting with **Offboard employee**.
 
-            **What's new in 0.1.1:** final End User License Agreement (version 1.0, shown again on first launch) and a new *Third-party notices* button in About.
+            **What's new in 0.1.2:** the app is renamed *Admin Console for M365* (previously *ECIT Admin Console*). Your saved connections are kept. License Agreement updated to version 1.1 for the new name (shown again on first launch). Not affiliated with or endorsed by Microsoft.
 
-            - Windows 10/11 (64-bit): `ECIT-Admin-Console-0.1.1-setup.exe`
-            - Mac with Apple silicon (M1 and later): `ECIT-Admin-Console-0.1.1-mac-apple-silicon.dmg`
-            - Mac with Intel processor: `ECIT-Admin-Console-0.1.1-mac-intel.dmg`
+            - Windows 10/11 (64-bit): `Admin-Console-for-M365-0.1.2-setup.exe`
+            - Mac with Apple silicon (M1 and later): `Admin-Console-for-M365-0.1.2-mac-apple-silicon.dmg`
+            - Mac with Intel processor: `Admin-Console-for-M365-0.1.2-mac-intel.dmg`
 
             First run: register the app in your own tenant (Connections… in the app, or `create-app-registration.ps1`). See the README.
             Verify downloads with `SHA256SUMS.txt`.

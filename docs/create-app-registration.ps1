@@ -1,6 +1,6 @@
 <#
 .SYNOPSIS
-  Creates the "ECIT Admin Console" app registration in YOUR tenant and grants admin consent.
+  Creates the "Admin Console for M365" app registration in YOUR tenant and grants admin consent.
 
 .DESCRIPTION
   Single-tenant, public client (desktop) app with redirect URI http://localhost and these
@@ -22,7 +22,7 @@
 [CmdletBinding()]
 param(
     [Parameter(Mandatory = $true)][string]$TenantId,
-    [string]$DisplayName = "ECIT Admin Console"
+    [string]$DisplayName = "Admin Console for M365"
 )
 
 $ErrorActionPreference = "Stop"
@@ -76,7 +76,7 @@ New-MgOauth2PermissionGrant -ClientId $sp.Id -ConsentType "AllPrincipals" `
     -ResourceId $graphSp.Id -Scope ($Scopes -join " ") | Out-Null
 
 Write-Host ""
-Write-Host "Done. In ECIT Admin Console click Connections... and enter:" -ForegroundColor Green
+Write-Host "Done. In Admin Console for M365 click Connections... and enter:" -ForegroundColor Green
 Write-Host "  Tenant:                   $tenant"
 Write-Host "  Application (client) ID:  $($app.AppId)"
 Write-Host ""

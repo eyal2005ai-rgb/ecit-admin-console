@@ -1,4 +1,4 @@
-"""ECIT Admin Console — entry point."""
+"""Admin Console for M365 — entry point."""
 import sys
 
 from PySide6.QtGui import QIcon

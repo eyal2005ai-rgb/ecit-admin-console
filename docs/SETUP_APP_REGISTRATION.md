@@ -1,6 +1,6 @@
-# One-time setup: register ECIT Admin Console in your tenant
+# One-time setup: register Admin Console for M365 in your tenant
 
-ECIT Admin Console signs in through an **app registration that you create and own in your own
+Admin Console for M365 signs in through an **app registration that you create and own in your own
 Microsoft 365 tenant**. ECIT has no app registration, no access to your tenant and no copy of
 your settings. You can delete the registration at any time, and the app then stops working
 for that tenant.
@@ -16,7 +16,7 @@ registration plus a **Privileged Role Administrator** to grant consent.
 ## Option A: Entra admin center (about 5 minutes)
 
 1. Open **entra.microsoft.com → Identity → Applications → App registrations → New registration**.
-2. **Name:** `ECIT Admin Console`
+2. **Name:** `Admin Console for M365`
 3. **Supported account types:** *Accounts in this organizational directory only (Single tenant)*.
 4. **Redirect URI:** platform **Public client/native (mobile & desktop)**, value `http://localhost`.
    Click **Register**.
@@ -60,7 +60,7 @@ permissions, grants admin consent and shows the Application (client) ID and Dire
 
 ## Add the connection in the app
 
-1. Open ECIT Admin Console and click **Connections…** (top bar).
+1. Open Admin Console for M365 and click **Connections…** (top bar).
 2. **Name:** anything that helps you recognise the tenant, for example the customer's name.
 3. **Tenant:** the Directory (tenant) ID, or a verified domain such as `contoso.onmicrosoft.com`.
 4. **Application (client) ID:** the ID you copied.
@@ -93,5 +93,5 @@ report shows exactly which step failed.
 
 ## Remove access
 
-Entra admin center → **App registrations** → **ECIT Admin Console** → **Delete**. Then delete the
+Entra admin center → **App registrations** → **Admin Console for M365** → **Delete**. Then delete the
 connection in the app (Connections… → Delete).
