@@ -4,8 +4,6 @@ Free desktop app that puts everyday Microsoft 365 admin jobs in one window: no m
 through five portals. Version 0.1 starts with the job that matters most for security:
 **offboarding an employee**. By [ECIT IT Services](https://ecit.co.il).
 
-> **Status: pre-release for testing.** Not announced yet.
-
 ![ECIT Admin Console](assets/admin-console-preview.png)
 
 ## Download
@@ -16,7 +14,7 @@ through five portals. Version 0.1 starts with the job that matters most for secu
 | Mac (Apple silicon, M1 and later) | [ECIT-Admin-Console-0.1.0-mac-apple-silicon.dmg](https://github.com/eyal2005ai-rgb/ecit-admin-console/releases/download/v0.1.0/ECIT-Admin-Console-0.1.0-mac-apple-silicon.dmg) | macOS 11 or later |
 | Mac (Intel) | [ECIT-Admin-Console-0.1.0-mac-intel.dmg](https://github.com/eyal2005ai-rgb/ecit-admin-console/releases/download/v0.1.0/ECIT-Admin-Console-0.1.0-mac-intel.dmg) | macOS 11 or later |
 
-All versions: see Releases. SHA-256 checksums are attached to each release (`SHA256SUMS.txt`).
+All versions: see [Releases](https://github.com/eyal2005ai-rgb/ecit-admin-console/releases). Product page: [ecit.co.il](https://ecit.co.il). SHA-256 checksums are attached to each release (`SHA256SUMS.txt`).
 
 ## What it does
 
