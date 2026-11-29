@@ -8,5 +8,5 @@ python -m pytest -q tests || exit /b 1
 rmdir /s /q build dist 2>nul
 pyinstaller --noconfirm packaging\ecit_console.spec || exit /b 1
 "%ProgramFiles(x86)%\Inno Setup 6\ISCC.exe" packaging\installer.iss || exit /b 1
-echo Done: dist\Admin-Console-for-M365-0.1.2-setup.exe
+echo Done: dist\Admin-Console-for-M365-0.1.3-setup.exe
 echo Unsigned: SmartScreen will show "More info" ^> "Run anyway".

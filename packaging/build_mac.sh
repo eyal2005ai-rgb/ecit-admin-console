@@ -8,6 +8,6 @@ rm -rf build dist
 pyinstaller --noconfirm packaging/ecit_console.spec
 mkdir -p dist/dmg && cp -R "dist/Admin Console for M365.app" dist/dmg/ && cp resources/EULA.txt resources/THIRD_PARTY_NOTICES.txt dist/dmg/ && cp docs/SETUP_APP_REGISTRATION.md docs/create-app-registration.ps1 dist/dmg/
 ln -sf /Applications dist/dmg/Applications
-hdiutil create -volname "Admin Console for M365" -srcfolder dist/dmg -ov -format UDZO "dist/${DMG_NAME:-Admin-Console-for-M365-0.1.2-mac.dmg}"
-echo "Done: dist/${DMG_NAME:-Admin-Console-for-M365-0.1.2-mac.dmg}"
+hdiutil create -volname "Admin Console for M365" -srcfolder dist/dmg -ov -format UDZO "dist/${DMG_NAME:-Admin-Console-for-M365-0.1.3-mac.dmg}"
+echo "Done: dist/${DMG_NAME:-Admin-Console-for-M365-0.1.3-mac.dmg}"
 echo "Unsigned: users must right-click > Open (or System Settings > Privacy & Security > Open Anyway)."

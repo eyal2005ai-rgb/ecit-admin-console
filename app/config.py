@@ -7,7 +7,7 @@ from pathlib import Path
 
 APP_NAME = "Admin Console for M365"
 APP_ID = "ECITAdminConsole"
-APP_VERSION = "0.1.2"
+APP_VERSION = "0.1.3"
 PUBLISHER = "ECIT IT Services"
 CONTACT_EMAIL = "info@ecit.co.il"
 WEBSITE = "https://ecit.co.il"

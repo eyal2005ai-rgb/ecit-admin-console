@@ -15,4 +15,4 @@ coll = COLLECT(exe, a.binaries, a.datas, name="Admin Console for M365")
 if sys.platform == "darwin":
     app = BUNDLE(coll, name="Admin Console for M365.app", icon=icon,
                  bundle_identifier="il.co.ecit.adminconsole",
-                 info_plist={"CFBundleShortVersionString": "0.1.2", "NSHighResolutionCapable": True})
+                 info_plist={"CFBundleShortVersionString": "0.1.3", "NSHighResolutionCapable": True})

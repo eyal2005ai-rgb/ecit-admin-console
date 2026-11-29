@@ -1,6 +1,6 @@
 ; Inno Setup script — shows the ECIT EULA as an accept screen before installing.
 #define AppName "Admin Console for M365"
-#define AppVersion "0.1.2"
+#define AppVersion "0.1.3"
 
 [Setup]
 AppId={{7585A021-C631-44BC-8996-70CA062E1878}
