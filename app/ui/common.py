@@ -37,14 +37,26 @@ class Worker(QRunnable):
             self.signals.done.emit(result)
 
 
+_ACTIVE: set = set()   # keeps running workers (and their signal objects) alive until they finish
+
+
 def run_in_background(fn, on_done=None, on_failed=None, on_progress=None) -> Worker:
     w = Worker(fn)
-    if on_done:
-        w.signals.done.connect(on_done)
-    if on_failed:
-        w.signals.failed.connect(on_failed)
+    w.setAutoDelete(False)
+    signals = w.signals
+    _ACTIVE.add(w)
+
+    def finish(*_):
+        _ACTIVE.discard(w)
+
     if on_progress:
-        w.signals.progress.connect(on_progress)
+        signals.progress.connect(on_progress)
+    if on_done:
+        signals.done.connect(on_done)
+    if on_failed:
+        signals.failed.connect(on_failed)
+    signals.done.connect(finish)
+    signals.failed.connect(finish)
     QThreadPool.globalInstance().start(w)
     return w
 
